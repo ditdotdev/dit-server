@@ -21,7 +21,7 @@ repositories {
     maven("https://repo1.maven.org/maven2/")
 }
 
-val ktorVersion = "3.6.1"
+val ktorVersion = "3.6.2"
 
 dependencies {
     implementation(kotlin("stdlib"))
